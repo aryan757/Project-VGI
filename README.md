@@ -9,11 +9,11 @@ This project implements a classification pipeline following the "Golden Rule" ap
 
 The project uses **Object-Oriented Programming (OOP)** design with clean, modular code that's easy to understand and extend.
 
-![System Architecture](assets/architecture_diagram.png)
+![System Architecture](./architecture_diagrams/architecture_diagram.png)
 
 ## 🗂️ Project Structure
 
-![Class Structure Diagram](assets/class_structure_diagram.png)
+![Class Structure Diagram](./architecture_diagrams/class_structure_diagram.png)
 
 ```
 project/
